@@ -12,7 +12,7 @@
 
 <div align="center">
 
-# 👨‍💻 Anil Jadhav
+# 👨‍💻 Shubham Dekate
 ### 👨‍💼 _Full Stack Developer & Technical Leader_
 
 **Angular** | **React** | **Node.js** | **Python** | **PHP** | **AWS** | **Docker** | **Kubernetes** | **TypeScript**
